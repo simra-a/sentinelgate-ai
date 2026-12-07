@@ -2,47 +2,4 @@
 An AI-powered Zero Trust security platform designed to detect compromised identities and insider threats through secure authentication, user behaviour analysis, and deception technology.
 ## Application Screenshots
 
-### 1. Landing Page
-![Landing Page](landing-page.png)
-
-### 2. Employee Registration
-![Signup](signup.png)
-
-### 3. Employee Login
-![Login](login.png)
-
-### 4. Mobile Number Verification
-![Mobile Verification](mobile-verification.png)
-
-### 5. OTP Verification
-![OTP Verification](otp-verification.png)
-
-### 6. Access Granted
-![Access Granted](access-granted.png)
-
-### 7. Access Denied
-![Access Denied](access-denied.png)
-
-### 8. Security Dashboard
-![Dashboard](dashboard.png)
-
-### 9. Users Management
-![Users Management](users-management.png)
-
-### 10. Behaviour Monitoring
-![Behaviour Monitoring](behaviour-monitoring.png)
-
-### 11. Activity Logs
-![Activity Logs](activity-logs.png)
-
-### 12. Risk Analysis
-![Risk Analysis](risk-analysis.png)
-
-### 13. Dataset Management
-![Dataset Management](dataset-management.png)
-
-### 14. Reports
-![Reports](reports.png)
-
-### 15. Settings
-![Settings](settings.png)
+\<table>   \<tr>     \<td align="center">\<b>1. Landing Page\</b>\<br>\<img src="landing-page.png" width="400">\</td>     \<td align="center">\<b>2. Employee Registration\</b>\<br>\<img src="signup.png" width="400">\</td>   \</tr>   \<tr>     \<td align="center">\<b>3. Employee Login\</b>\<br>\<img src="login.png" width="400">\</td>     \<td align="center">\<b>4. Mobile Verification\</b>\<br>\<img src="mobile-verification.png" width="400">\</td>   \</tr>   \<tr>     \<td align="center">\<b>5. OTP Verification\</b>\<br>\<img src="otp-verification.png" width="400">\</td>     \<td align="center">\<b>6. Access Granted\</b>\<br>\<img src="access-granted.png" width="400">\</td>   \</tr>   \<tr>     \<td align="center">\<b>7. Access Denied\</b>\<br>\<img src="access-denied.png" width="400">\</td>     \<td align="center">\<b>8. Security Dashboard\</b>\<br>\<img src="dashboard.png" width="400">\</td>   \</tr>   \<tr>     \<td align="center">\<b>9. Users Management\</b>\<br>\<img src="users-management.png" width="400">\</td>     \<td align="center">\<b>10. Behaviour Monitoring\</b>\<br>\<img src="behaviour-monitoring.png" width="400">\</td>   \</tr>   \<tr>     \<td align="center">\<b>11. Activity Logs\</b>\<br>\<img src="activity-logs.png" width="400">\</td>     \<td align="center">\<b>12. Risk Analysis\</b>\<br>\<img src="risk-analysis.png" width="400">\</td>   \</tr>   \<tr>     \<td align="center">\<b>13. Dataset Management\</b>\<br>\<img src="dataset-management.png" width="400">\</td>     \<td align="center">\<b>14. Reports\</b>\<br>\<img src="reports.png" width="400">\</td>   \</tr>   \<tr>     \<td align="center">\<b>15. Settings\</b>\<br>\<img src="settings.png" width="400">\</td>     \<td>\</td>   \</tr> \</table>
